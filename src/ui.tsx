@@ -1,6 +1,6 @@
 "use client";
 
-import { definePluginUi } from "@mailflare/plugin-sdk/ui";
+import { definePluginUi } from "@genius/workspace-plugin-sdk/ui";
 import { TrackingDefaultSetting } from "./components/default-setting";
 import { MessageOpenStatus, OpenedIndicator } from "./components/open-status";
 import { TrackOpensToggle } from "./components/track-toggle";

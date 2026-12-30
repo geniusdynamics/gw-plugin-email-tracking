@@ -28,7 +28,7 @@
 		"repository": "coworkinc/plugin-email-tracking"
 	},
 	"dependencies": {
-		"@mailflare/plugin-sdk": "*"
+		"@genius/workspace-plugin-sdk": "*"
 	},
 	"peerDependencies": {
 		"react": "*"

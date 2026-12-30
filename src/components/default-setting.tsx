@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { loadComposePreferences, SettingRow, Skeleton, Switch, updateComposePreferences, type PluginSlotProps } from "@mailflare/plugin-sdk/ui";
+import { loadComposePreferences, SettingRow, Skeleton, Switch, updateComposePreferences, type PluginSlotProps } from "@genius/workspace-plugin-sdk/ui";
 import { useStrings } from "./use-strings";
 
 /** Whether new messages start with read receipts on. */

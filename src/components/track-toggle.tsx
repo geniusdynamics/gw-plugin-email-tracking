@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { cn, Eye, EyeOff, getCachedComposePreferences, IconButton, loadComposePreferences, Tooltip, type PluginSlotProps } from "@mailflare/plugin-sdk/ui";
+import { cn, Eye, EyeOff, getCachedComposePreferences, IconButton, loadComposePreferences, Tooltip, type PluginSlotProps } from "@genius/workspace-plugin-sdk/ui";
 import { useStrings } from "./use-strings";
 
 /**

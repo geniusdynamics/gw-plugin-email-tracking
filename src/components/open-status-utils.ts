@@ -1,4 +1,4 @@
-import { apiFetch } from "@mailflare/plugin-sdk/ui";
+import { apiFetch } from "@genius/workspace-plugin-sdk/ui";
 import type { MessageOpenEvent, MessageTrackingSummary } from "../types";
 
 export async function fetchMessageTracking(messageId: string): Promise<MessageTrackingSummary | null> {

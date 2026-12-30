@@ -1,4 +1,4 @@
-import { apiFetch } from "@mailflare/plugin-sdk/ui";
+import { apiFetch } from "@genius/workspace-plugin-sdk/ui";
 
 export type TrackingHostResponse = { hostname: string | null; available: boolean; canAttach?: boolean };
 

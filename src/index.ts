@@ -1,4 +1,4 @@
-import { definePlugin, type PluginContext } from "@mailflare/plugin-sdk";
+import { definePlugin, type PluginContext } from "@genius/workspace-plugin-sdk";
 import { buildTrackingPixelUrl, injectTrackingPixel, resolveTrackingOrigin } from "./pixel-utils";
 import { routes } from "./routes";
 import { ensureTrackingToken, getOpenCounts, getTrackingHostForSender } from "./service";

@@ -1,4 +1,4 @@
-import { isMissingTableError, type PluginContext } from "@mailflare/plugin-sdk";
+import { isMissingTableError, type PluginContext } from "@genius/workspace-plugin-sdk";
 import { classifyOpen, createTrackingToken, isDuplicateOpen, MAX_STORED_OPENS } from "./pixel-utils";
 import type { MessageTrackingSummary } from "./types";
 

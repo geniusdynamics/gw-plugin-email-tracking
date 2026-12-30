@@ -1,5 +1,5 @@
 import { useCallback } from "react";
-import { translate, useLanguage } from "@mailflare/plugin-sdk/ui";
+import { translate, useLanguage } from "@genius/workspace-plugin-sdk/ui";
 import strings from "../strings.json";
 
 export function useStrings() {

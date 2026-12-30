@@ -1,11 +1,15 @@
 # plugin-email-tracking
 
-Read receipts: a [Mailflare](https://github.com/coworkinc/mailflare) plugin.
+Read receipts: a [Gen Workspace](https://github.com/geniusdynamics/gen-workspace) plugin.
 
-List it in Mailflare's `mailflare.config.json`; the build downloads it:
+For builds that use the verified Workspace source lock, select `email-tracking` in `mailflare.config.json` at the version in that build's lock. Example for a build that locks 1.1.0:
 
 ```json
 { "plugins": { "email-tracking": "1.1.0" } }
 ```
 
-To work on it, clone this repository into `extensions/plugin-email-tracking` of a Mailflare checkout (a folder with `.git` is never replaced). Tests run from Mailflare's folder with `npm test`.
+The [Gen Workspace Extensions catalog](https://github.com/geniusdynamics/gen-workspace-extensions) lists the reviewed source commit. Older tag-based builds still use their configured release sources; these snapshots have no release tags.
+
+This source uses the private, host-provided `@genius/workspace-plugin-sdk`. Build it with a Gen Workspace checkout that supports that name. Older hosts that only resolve `@mailflare/plugin-sdk` need a compatible earlier snapshot. The SDK is bundled with the host.
+
+Develop in this repository. For integration tests, use an isolated Gen Workspace checkout with a reviewed source lock matching the candidate commit and tree; a clone at `extensions/plugin-email-tracking` cannot override a locked starter.

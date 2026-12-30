@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
-import * as sdk from "@mailflare/plugin-sdk/ui";
-import { Button, CredentialRow, IconButton, Info, StatusBadge, StatusRow, Tooltip, type PluginSlotProps } from "@mailflare/plugin-sdk/ui";
+import * as sdk from "@genius/workspace-plugin-sdk/ui";
+import { Button, CredentialRow, IconButton, Info, StatusBadge, StatusRow, Tooltip, type PluginSlotProps } from "@genius/workspace-plugin-sdk/ui";
 import { attachTrackingHost, probeTrackingHost, requestTrackingHost, type TrackingHostResponse } from "./tracking-host-utils";
 import { useStrings } from "./use-strings";
 

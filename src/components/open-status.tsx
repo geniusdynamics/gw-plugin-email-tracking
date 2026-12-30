@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Eye, EyeOff, formatUserDate } from "@mailflare/plugin-sdk/ui";
+import { Eye, EyeOff, formatUserDate } from "@genius/workspace-plugin-sdk/ui";
 import type { MessageTrackingSummary } from "../types";
 import { describeOpenEvent, fetchMessageTracking } from "./open-status-utils";
 import { useStrings } from "./use-strings";

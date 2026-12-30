@@ -1,4 +1,4 @@
-import { isUniqueConstraintError, type PluginRoute } from "@mailflare/plugin-sdk";
+import { isUniqueConstraintError, type PluginRoute } from "@genius/workspace-plugin-sdk";
 import { normalizeTrackingHost, parseTrackingToken, TRACKING_PIXEL_GIF, TRACKING_PIXEL_HEADERS } from "./pixel-utils";
 import { getDomainTrackingHost, getMessageTrackingSummary, recordOpen, setDomainTrackingHost, TrackingHostsUnavailableError } from "./service";
 
